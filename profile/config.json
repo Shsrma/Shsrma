@@ -1,0 +1,34 @@
+{
+  "username": "Shsrma",
+  "name": "Ankur Sharma",
+  "headerName": "ANKUR",
+  "role": "Computer Science Engineer",
+  "focus": "Full Stack (MERN) | Python | AI/ML",
+  "location": "Jaipur, India",
+  "about": [
+    { "text": "open to software, full stack and AI/ML roles", "when": "now" },
+    { "text": "complete B.Tech CSE at Vivekananda Global University", "when": "2026" },
+    { "text": "ship e-commerce features at Peri Technologies", "when": "May - Aug 2026" },
+    { "text": "build MERN apps at SkillFied Mentor", "when": "Jan - Apr 2026" },
+    { "text": "start first web internship at InternPe", "when": "2024" }
+  ],
+  "stack": [
+    ["Python", "python"], ["JavaScript", "javascript"], ["TypeScript", "typescript"], ["Java", "openjdk"],
+    ["C++", "cplusplus"], ["PHP", "php"], ["React", "react"], ["Node.js", "nodedotjs"],
+    ["Express", "express"], ["FastAPI", "fastapi"], ["Laravel", "laravel"], ["MongoDB", "mongodb"],
+    ["MySQL", "mysql"], ["PostgreSQL", "postgresql"], ["Docker", "docker"], ["Git", "git"]
+  ],
+  "projects": [
+    { "name": "SupportSphere AI", "url": "https://github.com/Shsrma/SupportSphere-AI", "text": "Ticket management with Gemini AI analysis and role-based access", "lang": "JavaScript", "color": "#f1e05a", "tags": ["MERN", "Gemini AI"] },
+    { "name": "Card Fraud Detection", "url": "https://github.com/Shsrma/CCRD", "text": "Fraud scoring API and dashboard, trained on synthetic data", "lang": "Python", "color": "#3572A5", "tags": ["FastAPI", "XGBoost"] },
+    { "name": "Hybrid Blockchain Storage", "url": "https://github.com/Shsrma/ASproject_hybrid", "text": "File storage on IPFS with a tamper-evident SHA-256 ledger", "lang": "Python", "color": "#3572A5", "tags": ["Flask", "Java", "IPFS"] },
+    { "name": "Shree Creation", "url": "https://github.com/Shsrma/Shree-creation-v2", "text": "English/Hindi catalogue and orders for a signage workshop", "lang": "JavaScript", "color": "#f1e05a", "tags": ["React", "MongoDB"] }
+  ],
+  "links": [
+    { "label": "Portfolio", "icon": "globe", "url": "https://ankursharma-20.netlify.app" },
+    { "label": "LinkedIn", "icon": "linkedin", "url": "https://www.linkedin.com/in/ankur-s-52686427b" },
+    { "label": "Kaggle", "icon": "kaggle", "url": "https://www.kaggle.com/ankur20sharma" },
+    { "label": "Email", "icon": "gmail", "url": "mailto:ankurbpradhan@gmail.com" }
+  ],
+  "email": "ankurbpradhan@gmail.com"
+}
