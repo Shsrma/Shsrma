@@ -1,6 +1,6 @@
 // Draws every card (light and dark) and writes the README. Edit config.json, not this file.
 import { createHash } from 'node:crypto';
-import { mkdir, readFile, writeFile } from 'node:fs/promises';
+import { mkdir, readFile, readdir, rm, writeFile } from 'node:fs/promises';
 import sharp from 'sharp';
 import subsetFont from 'subset-font';
 import * as icons from 'simple-icons';
@@ -31,6 +31,12 @@ function sampleData() {
   }
   return { commits: 120, prs: 12, issues: 6, stars: 9, repos: 20, total: weeks.flat().reduce((a, d) => a + d.count, 0), weeks,
     languages: [['JavaScript', '#f1e05a', 48], ['Python', '#3572A5', 27], ['TypeScript', '#3178c6', 15], ['CSS', '#663399', 10]].map(([name, color, size]) => ({ name, color, size })) };
+}
+
+// Pinned repos are shown as the projects. Wording in config.json wins for repos listed there.
+const same = (a, b) => a.toLowerCase().replace(/\/$/, '') === b.toLowerCase().replace(/\/$/, '');
+if (data.pinned?.length) {
+  cfg.projects = data.pinned.map((r) => cfg.projects.find((p) => same(p.url, r.url)) ?? { ...r, name: r.name.replace(/[-_]+/g, ' ').trim(), text: r.text || 'See the code on GitHub' });
 }
 
 // ---------- helpers ----------
@@ -203,7 +209,7 @@ function languages(t) {
   c.add(c.text(32, 52, 26, 'Languages', { bold: true }));
   const owner = list.flatMap((l) => Array(l.pct).fill(l));
   const byRow = (i) => [34 + (i % 10) * 31, 84 + ((i / 10) | 0) * 31];
-  for (let i = 0; i < 100; i += 2) {
+  for (let i = 0; i < owner.length; i += 2) {
     const [a, b] = [owner[i], owner[i + 1]];
     c.add(at(0.2 + i * 0.022, tint(a.color, squares([byRow(i)], 26)) + tint(b.color, squares([byRow(i + 1)], 26))));
   }
@@ -255,21 +261,27 @@ function heading(t) {
   for (let i = 0; i < 24; i++) c.add(at(0.1 + i * 0.05, tint(t.sq[1 + (i % 4)], squares([[1242 - (24 - i) * 26, 38]], 19))));
   return c.svg();
 }
+const clip = (str, max) => (str.length > max ? `${str.slice(0, max - 3).trim()}...` : str);
 function wrap(str, max) {
   const lines = [''];
   for (const w of str.split(' ')) (lines.at(-1) + w).length > max ? lines.push(`${w} `) : (lines[lines.length - 1] += `${w} `);
   return lines.map((l) => l.trim());
 }
 function project(p, t) {
-  const c = new Card(630, 250, t, `${p.name}: ${p.text}. ${p.lang}, ${p.tags.join(', ')}`);
+  const c = new Card(630, 250, t, `${p.name}: ${p.text}. ${[p.lang, ...p.tags].filter(Boolean).join(', ')}`);
   c.stay = true; // links: build once, then stay readable
-  c.add(at(0.1, tint(t.sq[1], squares([[32, 34]], 9)) + tint(t.sq[3], squares([[44, 34], [32, 46]], 9)) + tint(t.accent, squares([[44, 46]], 9)) + c.text(70, 55, 28, p.name, { bold: true }), 'u'));
-  wrap(p.text, 38).slice(0, 3).forEach((l, i) => c.add(at(0.35 + i * 0.15, c.text(32, 103 + i * 32, 23, l, { fill: t.soft }), 'u')));
+  c.add(at(0.1, tint(t.sq[1], squares([[32, 34]], 9)) + tint(t.sq[3], squares([[44, 34], [32, 46]], 9)) + tint(t.accent, squares([[44, 46]], 9)) + c.text(70, 55, 28, clip(p.name, 30), { bold: true }), 'u'));
+  const lines = wrap(p.text, 38);
+  if (lines.length > 3) lines[2] = `${clip(lines[2], 35).replace(/\W+$/, '')}...`;
+  lines.slice(0, 3).forEach((l, i) => c.add(at(0.35 + i * 0.15, c.text(32, 103 + i * 32, 23, l, { fill: t.soft }), 'u')));
   let x = 32;
-  c.add(at(0.8, tint(p.color, squares([[x, 201]], 17)) + c.text(x + 27, 217, 20, p.lang), 'u'));
-  x += 27 + p.lang.length * 12 + 22;
+  if (p.lang) {
+    c.add(at(0.8, tint(p.color, squares([[x, 201]], 17)) + c.text(x + 27, 217, 20, p.lang), 'u'));
+    x += 27 + p.lang.length * 12 + 22;
+  }
   p.tags.forEach((tag, i) => {
     const w = tag.length * 11.4 + 26;
+    if (x + w > 604) return;
     c.add(at(1 + i * 0.15, `<rect x="${n(x)}" y="193" width="${n(w)}" height="34" rx="17" fill="${t.sq[0]}" stroke="${t.border}" stroke-width="1.5"/>${c.text(x + w / 2, 217, 19, tag, { fill: t.accent, anchor: 'middle' })}`, 'f'));
     x += w + 10;
   });
@@ -294,6 +306,7 @@ function footer(t) {
 // ---------- write ----------
 const out = new URL('cards/', dir);
 await mkdir(out, { recursive: true });
+for (const file of await readdir(out)) if (file.startsWith('project-')) await rm(new URL(file, out));
 const cards = { header, about, stack, stats, languages, streak, heading, footer };
 cfg.projects.forEach((p, i) => (cards[`project-${i + 1}`] = (t) => project(p, t)));
 cfg.links.forEach((l, i) => (cards[`link-${i + 1}`] = (t) => link(l, t)));
@@ -333,7 +346,7 @@ ${pic('footer', '100%')}
 
 **${cfg.name}** | ${cfg.role} | ${cfg.focus.replaceAll('|', '·')}
 
-${cfg.projects.map((p) => `- [${p.name}](${p.url}): ${p.text}`).join('\n')}
+${cfg.projects.map((p) => `- [${esc(p.name)}](${p.url}): ${esc(p.text)}`).join('\n')}
 
 Portfolio: ${cfg.links[0].url} · LinkedIn: ${cfg.links[1].url} · Email: ${cfg.email}
 `);
