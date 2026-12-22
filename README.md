@@ -1,27 +1,50 @@
-# 💫 About Me:
-Ankur Sharma<br>📱+91-9414407192<br><br>🚀 Live Deployments<br>Primary Portfolio: https://ankur-sharma.me<br>Netlify Deployment: https://ankursharma-20.netlify.app/<br>Vercel Deployment: https://ankur-sharma-20.vercel.app<br>💼 Professional Networks<br>LinkedIn: https://www.linkedin.com/in/ankur-s-52686427b<br>GitHub: https://github.com/Shsrma<br>Kaggle: https://www.kaggle.com/ankur20sharma<br>📧 Contact<br>Primary Email: ankurbpradhan@gmail.com<br>Business Email: ankurbpradhan@outlook.com<br>WhatsApp: https://wa.me/919414407192<br>🌐 Social Media<br>Instagram: https://www.instagram.com/ankur__sharmaaa/<br>Snapchat: https://www.snapchat.com/add/asharma231231<br>Discord: ankursharma_04180
+<div align="center">
 
+# Ankur Sharma
 
-## 🌐 Socials:
-[![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:ankurbpradhan@gmail.com) 
+### Computer Science Engineer | Full Stack (MERN) | Python & AI/ML
 
-# 💻 Tech Stack:
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![GitLab](https://img.shields.io/badge/gitlab-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=Shsrma&theme=neon&hide_border=true&include_all_commits=true&count_private=true)<br/>
-![](https://streak-stats.demolab.com/?user=Shsrma&theme=neon&hide_border=true)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=Shsrma&theme=neon&hide_border=true&include_all_commits=true&count_private=true&layout=compact)
+B.Tech CSE, Vivekananda Global University (2022–2026) · 3 internships · Jaipur, India
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=Shsrma&theme=radical&no-frame=false&no-bg=true&margin-w=4)
+[![Portfolio](https://img.shields.io/badge/Portfolio-007FFF?style=for-the-badge&logo=netlify&logoColor=white)](https://ankursharma-20.netlify.app)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0F52BA?style=for-the-badge)](https://www.linkedin.com/in/ankur-s-52686427b)
+[![Kaggle](https://img.shields.io/badge/Kaggle-0F52BA?style=for-the-badge&logo=kaggle&logoColor=white)](https://www.kaggle.com/ankur20sharma)
+[![Email](https://img.shields.io/badge/Email-0F52BA?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ankurbpradhan@gmail.com)
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight)
+</div>
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=Shsrma&limit=5&theme=blue_navy&combine_all_yearly_contributions=true)
+## 🚀 Featured Projects
 
----
-[![](https://komarev.com/ghpvc/?username=Shsrma&icon=2&color=3)](https://visitcount.itsvg.in)
+| Project | What it does | Built with |
+|---|---|---|
+| [SupportSphere AI](https://github.com/Shsrma/SupportSphere-AI) | Ticket management with Gemini AI analysis and role-based access | React, Node.js, Express, MongoDB |
+| [Credit Card Fraud Detection](https://github.com/Shsrma/CCRD) | Fraud scoring API and dashboard, trained on synthetic data | Python, FastAPI, XGBoost, React |
+| [Hybrid Blockchain Storage](https://github.com/Shsrma/ASproject_hybrid) | File storage on IPFS with a tamper-evident SHA-256 ledger | Python, Flask, Java, Docker |
+| [Shree Creation](https://github.com/Shsrma/Shree-creation-v2) | English/Hindi catalogue and order system for a signage workshop | React, Node.js, MongoDB |
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## 💻 Tech Stack
+
+![Python](https://img.shields.io/badge/Python-071022?style=for-the-badge&logo=python&logoColor=0AFFFF)
+![JavaScript](https://img.shields.io/badge/JavaScript-071022?style=for-the-badge&logo=javascript&logoColor=0AFFFF)
+![TypeScript](https://img.shields.io/badge/TypeScript-071022?style=for-the-badge&logo=typescript&logoColor=0AFFFF)
+![Java](https://img.shields.io/badge/Java-071022?style=for-the-badge&logo=openjdk&logoColor=0AFFFF)
+![C++](https://img.shields.io/badge/C%2B%2B-071022?style=for-the-badge&logo=cplusplus&logoColor=0AFFFF)
+![PHP](https://img.shields.io/badge/PHP-071022?style=for-the-badge&logo=php&logoColor=0AFFFF)
+
+![React](https://img.shields.io/badge/React-071022?style=for-the-badge&logo=react&logoColor=0AFFFF)
+![Node.js](https://img.shields.io/badge/Node.js-071022?style=for-the-badge&logo=nodedotjs&logoColor=0AFFFF)
+![Express](https://img.shields.io/badge/Express-071022?style=for-the-badge&logo=express&logoColor=0AFFFF)
+![FastAPI](https://img.shields.io/badge/FastAPI-071022?style=for-the-badge&logo=fastapi&logoColor=0AFFFF)
+![Laravel](https://img.shields.io/badge/Laravel-071022?style=for-the-badge&logo=laravel&logoColor=0AFFFF)
+
+![scikit-learn](https://img.shields.io/badge/scikit--learn-071022?style=for-the-badge&logo=scikitlearn&logoColor=0AFFFF)
+![Pandas](https://img.shields.io/badge/Pandas-071022?style=for-the-badge&logo=pandas&logoColor=0AFFFF)
+![NumPy](https://img.shields.io/badge/NumPy-071022?style=for-the-badge&logo=numpy&logoColor=0AFFFF)
+
+![MongoDB](https://img.shields.io/badge/MongoDB-071022?style=for-the-badge&logo=mongodb&logoColor=0AFFFF)
+![MySQL](https://img.shields.io/badge/MySQL-071022?style=for-the-badge&logo=mysql&logoColor=0AFFFF)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-071022?style=for-the-badge&logo=postgresql&logoColor=0AFFFF)
+![Docker](https://img.shields.io/badge/Docker-071022?style=for-the-badge&logo=docker&logoColor=0AFFFF)
+![Git](https://img.shields.io/badge/Git-071022?style=for-the-badge&logo=git&logoColor=0AFFFF)
+
+📫 Open to software engineering, full stack and AI/ML roles: **ankurbpradhan@gmail.com**
