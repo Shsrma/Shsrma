@@ -14,11 +14,13 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/heading-dark.svg"><img src="profile/cards/heading-light.svg" width="100%" alt="Featured projects"></picture>
 
-<a href="https://github.com/Shsrma/SupportSphere-AI"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-1-dark.svg"><img src="profile/cards/project-1-light.svg" width="49%" alt="SupportSphere AI: Ticket management with Gemini AI analysis and role-based access. JavaScript, MERN, Gemini AI"></picture></a>
+<a href="https://github.com/Shsrma/ASproject_hybrid"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-1-dark.svg"><img src="profile/cards/project-1-light.svg" width="49%" alt="Hybrid Blockchain Storage: File storage on IPFS with a tamper-evident SHA-256 ledger. Python, Flask, Java, IPFS"></picture></a>
 <a href="https://github.com/Shsrma/CCRD"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-2-dark.svg"><img src="profile/cards/project-2-light.svg" width="49%" alt="Card Fraud Detection: Fraud scoring API and dashboard, trained on synthetic data. Python, FastAPI, XGBoost"></picture></a>
 
-<a href="https://github.com/Shsrma/ASproject_hybrid"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-3-dark.svg"><img src="profile/cards/project-3-light.svg" width="49%" alt="Hybrid Blockchain Storage: File storage on IPFS with a tamper-evident SHA-256 ledger. Python, Flask, Java, IPFS"></picture></a>
-<a href="https://github.com/Shsrma/Shree-creation-v2"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-4-dark.svg"><img src="profile/cards/project-4-light.svg" width="49%" alt="Shree Creation: English/Hindi catalogue and orders for a signage workshop. JavaScript, React, MongoDB"></picture></a>
+<a href="https://github.com/Shsrma/SupportSphere-AI"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-3-dark.svg"><img src="profile/cards/project-3-light.svg" width="49%" alt="SupportSphere AI: Ticket management with Gemini AI analysis and role-based access. JavaScript, MERN, Gemini AI"></picture></a>
+<a href="https://github.com/Shsrma/Ankur_Sharma_20"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-4-dark.svg"><img src="profile/cards/project-4-light.svg" width="49%" alt="Ankur Sharma 20: See the code on GitHub. TypeScript"></picture></a>
+
+<a href="https://github.com/Shsrma/Code_Continuum_AI"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-5-dark.svg"><img src="profile/cards/project-5-light.svg" width="49%" alt="Code Continuum AI: &quot;Preserve the knowledge, not just the code.&quot;  Because source code alone doesn't contain everything a developer needs.. TypeScript"></picture></a>
 
 <a href="https://ankursharma-20.netlify.app"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-1-dark.svg"><img src="profile/cards/link-1-light.svg" width="23%" alt="Portfolio"></picture></a>
 <a href="https://www.linkedin.com/in/ankur-s-52686427b"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-2-dark.svg"><img src="profile/cards/link-2-light.svg" width="23%" alt="LinkedIn"></picture></a>
@@ -31,9 +33,10 @@
 
 **Ankur Sharma** | Computer Science Engineer | Full Stack (MERN) · Python · AI/ML
 
-- [SupportSphere AI](https://github.com/Shsrma/SupportSphere-AI): Ticket management with Gemini AI analysis and role-based access
-- [Card Fraud Detection](https://github.com/Shsrma/CCRD): Fraud scoring API and dashboard, trained on synthetic data
 - [Hybrid Blockchain Storage](https://github.com/Shsrma/ASproject_hybrid): File storage on IPFS with a tamper-evident SHA-256 ledger
-- [Shree Creation](https://github.com/Shsrma/Shree-creation-v2): English/Hindi catalogue and orders for a signage workshop
+- [Card Fraud Detection](https://github.com/Shsrma/CCRD): Fraud scoring API and dashboard, trained on synthetic data
+- [SupportSphere AI](https://github.com/Shsrma/SupportSphere-AI): Ticket management with Gemini AI analysis and role-based access
+- [Ankur Sharma 20](https://github.com/Shsrma/Ankur_Sharma_20): See the code on GitHub
+- [Code Continuum AI](https://github.com/Shsrma/Code_Continuum_AI): &quot;Preserve the knowledge, not just the code.&quot;  Because source code alone doesn't contain everything a developer needs.
 
 Portfolio: https://ankursharma-20.netlify.app · LinkedIn: https://www.linkedin.com/in/ankur-s-52686427b · Email: ankurbpradhan@gmail.com
