@@ -10,7 +10,7 @@
 <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img src="profile/cards/stats-light.svg" width="49%" alt="GitHub stats: 174 commits, 5 prs, 0 issues, 5 stars, 29 repos"></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img src="profile/cards/languages-light.svg" width="49%" alt="Languages: Python 68%, TypeScript 18%, JavaScript 12%, CSS 1%, Other 1%"></picture>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img src="profile/cards/streak-light.svg" width="100%" alt="208 contributions in the last year. Current streak 1 days, longest streak 5 days"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img src="profile/cards/streak-light.svg" width="100%" alt="208 contributions in the last year. Current streak 0 days, longest streak 5 days"></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/heading-dark.svg"><img src="profile/cards/heading-light.svg" width="100%" alt="Featured projects"></picture>
 
