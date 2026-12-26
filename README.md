@@ -7,10 +7,10 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stack-dark.svg"><img src="profile/cards/stack-light.svg" width="100%" alt="Tech stack: Python, JavaScript, TypeScript, Java, C++, PHP, React, Node.js, Express, FastAPI, Laravel, MongoDB, MySQL, PostgreSQL, Docker, Git"></picture>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img src="profile/cards/stats-light.svg" width="49%" alt="GitHub stats: 121 commits, 11 prs, 0 issues, 7 stars, 9 repos"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img src="profile/cards/stats-light.svg" width="49%" alt="GitHub stats: 126 commits, 12 prs, 0 issues, 7 stars, 9 repos"></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img src="profile/cards/languages-light.svg" width="49%" alt="Languages: TypeScript 43%, JavaScript 31%, Python 21%, Java 2%, CSS 1%, Other 2%"></picture>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img src="profile/cards/streak-light.svg" width="100%" alt="225 contributions in the last year. Current streak 1 days, longest streak 5 days"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img src="profile/cards/streak-light.svg" width="100%" alt="236 contributions in the last year. Current streak 2 days, longest streak 5 days"></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/heading-dark.svg"><img src="profile/cards/heading-light.svg" width="100%" alt="Featured projects"></picture>
 
